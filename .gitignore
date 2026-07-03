@@ -1,0 +1,9 @@
+venv/
+.env
+indexes/
+documents/
+__pycache__/
+*.pyc
+.DS_Store
+PageIndex-main/
+*.pdf

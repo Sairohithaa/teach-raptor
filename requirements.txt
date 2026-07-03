@@ -1,0 +1,13 @@
+streamlit
+groq
+python-dotenv
+requests
+numpy
+scikit-learn
+pandas
+llama-index-core
+llama-index-llms-groq
+llama-index-embeddings-huggingface
+llama-index-readers-file
+sentence-transformers
+torch
